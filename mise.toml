@@ -4,7 +4,6 @@ minimum_release_age = "7d"
 [tools]
 arbitre = "3.1.0"
 claude = "2.1.358"
-pinact = "5.0.2"  # [skip ci]
 ruff = "0.17.8"
 rumdl = "0.4.4"
 shellcheck = "0.12.0"
@@ -62,7 +61,3 @@ depends = ["lint", "validate"]
 [tasks.ci]
 description = "Lint and validate (what CI runs)"
 depends = ["lint", "validate"]
-
-[tasks.pinup]
-description = "Update the pinned action digests"
-run = "pinact run -u --min-age 7"
