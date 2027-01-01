@@ -2,7 +2,7 @@
 """Lay out a honkit handbook repository from the japanese-oss-handbook templates.
 
 The templates hold the whole setup of a handbook repository: mise tasks, rumdl,
-tombi, actionlint, the CI workflow that deploys to GitHub Pages, Dependabot and
+tombi, arbitre, the CI workflow that deploys to GitHub Pages, Dependabot and
 the minimal English README. Existing files are kept unless --force is given.
 
 Example:

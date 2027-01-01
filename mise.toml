@@ -2,7 +2,7 @@
 minimum_release_age = "7d"
 
 [tools]
-actionlint = "1.7.12"
+arbitre = "3.1.0"
 claude = "2.1.358"
 node = "26.15.1"  # [skip ci]
 # https://github.com/yarnpkg/berry/issues/7182
@@ -43,8 +43,8 @@ description = "Check TOML formatting and lint it with tombi"
 run = ["tombi format --check", "tombi lint --error-on-warnings"]
 
 [tasks."lint:actions"]
-description = "Lint the GitHub Actions workflows with actionlint (and shellcheck)"
-run = "actionlint .github/workflows/*.yml"
+description = "Lint the GitHub Actions workflows with arbitre (and shellcheck)"
+run = "arbitre .github/workflows/*.yml"
 
 [tasks."lint:py"]
 description = "Lint the Python scripts of the skills with ruff"

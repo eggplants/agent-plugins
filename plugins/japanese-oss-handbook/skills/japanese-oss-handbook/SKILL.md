@@ -1,6 +1,6 @@
 ---
 name: japanese-oss-handbook
-description: 任意の OSS について、日本語のハンドブック（使い方の解説書）を HonKit で書き、Public な GitHub リポジトリとして公開できる状態まで整える。対象のソースを読み、隔離した環境で実際に動かした出力だけを実行例に使い、eli5 の方針で SVG の図を描き、japanese-tech-writing・cognitive-rhythm-writing・yomiyasu の規範で書いて推敲する。mise・rumdl・tombi・actionlint の設定、lint とビルドと GitHub Pages への公開を行う GitHub Actions、Dependabot も用意する。「〇〇 の book / handbook / 解説書 / 入門書 / 日本語ドキュメントを作りたい」「honkit で〇〇 の本を書いて」「既存のハンドブックと同じ形で〇〇 の本を」のような依頼で使う。参考にする目次や既存の本は、添えられていてもいなくてもよい。HonKit で作った日本語のハンドブックの見出しや章を直すとき、公開するときにも使う。
+description: 任意の OSS について、日本語のハンドブック（使い方の解説書）を HonKit で書き、Public な GitHub リポジトリとして公開できる状態まで整える。対象のソースを読み、隔離した環境で実際に動かした出力だけを実行例に使い、eli5 の方針で SVG の図を描き、japanese-tech-writing・cognitive-rhythm-writing・yomiyasu の規範で書いて推敲する。mise・rumdl・tombi・arbitre の設定、lint とビルドと GitHub Pages への公開を行う GitHub Actions、Dependabot も用意する。「〇〇 の book / handbook / 解説書 / 入門書 / 日本語ドキュメントを作りたい」「honkit で〇〇 の本を書いて」「既存のハンドブックと同じ形で〇〇 の本を」のような依頼で使う。参考にする目次や既存の本は、添えられていてもいなくてもよい。HonKit で作った日本語のハンドブックの見出しや章を直すとき、公開するときにも使う。
 ---
 
 # OSS の日本語ハンドブックを作る
@@ -112,7 +112,7 @@ scaffold.py は `$SKILL/assets/template/` の設定一式を書き、既にあ�
 | ファイル | 役割 |
 |---|---|
 | `book.json` | 題名（`<名前> handbook`）、説明、`language: ja`、日本語で検索できる search-pro、`src/styles/website.css` |
-| `mise.toml` | ツール（node、pnpm、rumdl、tombi、actionlint、shellcheck ほか）と、`init`、`serve`、`build`、`fmt`、`lint`、`ci`、`pinup` のタスク |
+| `mise.toml` | ツール（node、pnpm、rumdl、tombi、arbitre、shellcheck ほか）と、`init`、`serve`、`build`、`fmt`、`lint`、`ci`、`pinup` のタスク |
 | `.rumdl.toml`、`tombi.toml` | Markdown と TOML の lint。参照用のクローンを除外する |
 | `.github/workflows/ci.yml` | `mise run ci` を実行し、既定ブランチなら GitHub Pages に公開する |
 | `.github/dependabot.yml` | Actions と npm を月に 1 回、7 日のクールダウン付きで更新する |

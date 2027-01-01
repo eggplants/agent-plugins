@@ -27,7 +27,7 @@
 - 対象のソースを読み、隔離した環境で実際に動かした出力だけを実行例に載せます。
 - 見出しの形、ページどうしのリンク、HonKit の落とし穴（テンプレートの構文、目次の `<` と `>`）を、同梱のスクリプトで検査します。
 - 図は SVG で描き、PNG にして見た目を確かめます。
-- リポジトリには、mise のタスク、rumdl・tombi・actionlint の設定、lint とビルドと GitHub Pages への公開を行う GitHub Actions、Dependabot を用意します。
+- リポジトリには、mise のタスク、rumdl・tombi・arbitre の設定、lint とビルドと GitHub Pages への公開を行う GitHub Actions、Dependabot を用意します。
 
 ## 必要なもの
 
